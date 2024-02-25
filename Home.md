@@ -22,7 +22,7 @@ Improving the performance, availability, and reliability of the NEAR ecosystem i
 ## Working Group Members
 * Project Oversight - Konrad Merino, Head of Blockchain Success, NEAR Foundation
 * Product Manager - Gautham Ravi, Sr. Product Manager, Pagoda
-* Facilitator - Trentin C Bergeron, Sr. Technical Program Manager, Pagoda
+* Project Manager - Trentin C Bergeron, Sr. Technical Program Manager, Pagoda
 * Technical BD - Vikas Pandey, Success & Partner Engineering, NEAR Foundation
 * Technical Advisor - Firat Sertgoz, Engineering Manager, Pagoda
 * Technical Advisor - Patrick Engvall, Sr. Engineer, Pagoda
