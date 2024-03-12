@@ -21,21 +21,24 @@ The basic structure is one of "issues" -- the generic Github item type -- config
 2. **Backlog** = this status is for items that will be worked on in later cycles. The project team should have a regular cadence of "pruning" the repository and planning cycles by selecting appropriate projects and tasks from the **Backlog**.
 3. **Selected** = Items that have not been started. The project team planners have selected these items for work in the current cycle.
 4. **In Progress** = A task that is current being worked on.
-5. **Pending Approval** = A task or project that has completed work and is awaiting approval from the project leadership verifying it has been completed as per the agreed functionality, quality, and expectations of the proposal, requirements, expectations, or specifications.
+5. **Pending Approval** = A Project that has completed work and is awaiting approval from the project leadership verifying it has been completed as per the agreed functionality, quality, and expectations of the proposal, requirements, expectations, or specifications.
 6. **Blocked** = Something is preventing this task or project from being completed. Work has stopped. This could be due to an upstream dependency, technical issue, or pending decision.
 7. **Done** = Work on this task or project is complete.
 8. **Project** = a special status for Project items, to keep them seperate from Tasking workflow. This helps keep the Kanban board focused on tasks while projects can be listed in the roadmap.
 
 ### Workflow
-1. A Project is submitted in Triage status with all pertinent details to accomplish the Project.
-2. Tasks are submitted in Triage and linked under that Project with a Task List, outlining the specific steps required to accomplish the Project.
-3. The Project Team plans what Projects and Tasks are the highest priority for the current Cycle.
+1. A Project is submitted (with Project status) with all pertinent details to accomplish the Project.
+2. Tasks are submitted in Triage status and linked under that Project with a Task List, outlining the specific steps required to accomplish the Project.
+3. The Working Group, Committee, and each specific project team plans what Projects and Tasks are the highest priority for the current Cycle.
+4. Tasks are Triaged to determine complexity, severity, and priority. If moved to Selected status, they are to be completed in the current cycle. If they are set to Backlog status, they will be picked up in a future cycle.
+5. Participants from partners and ecosystem devs should be added to the repo and Github Project so they can be assigned tasks and keep everyone apprised of their progress.
+6. Project teams should report on any changes, blockers, and finished tasks by setting the appropriate status and commenting on Tasks.
 
 ## Creating Projects
 
 1. Select the "New Issue" button on the Issues page.
 2. Select the Project template ("Get started" button).
-3. Add a Title. Keep the [PROJECT] label.
+3. Add a Title. Keep the [PROJECT] prefix.
 4. Fill out as many details as possible. Call out other participants to add more details if needed.
 5. Under Task List, select the task list button in the tool bar. This makes it easier to add linked tasks later.
 6. Select the Infrastructure Working Group at NEAR project on the right.
@@ -83,9 +86,46 @@ Things to consider when creating a task;
 
 ## Creating Defects
 
+After something is completed (released to production), errors may arise. These errors or issues should be submitted as Defects.
+
+1. Select the "New issue" button.
+1. Select the Defect template ("Get started" button).
+1. Enter in a Title. Keep the [DEFECT] prefix.
+1. Be Sure that all areas are defined. It's especially important to include steps to reproduce, attaching error logs, and/or attaching screenshots.
+1. Be sure to include what you expected!
+1. Under the Projects section on the right, select the Cog, and choose "Infrastructure Working Group" under NEAR.
+1. Select "Submit new issue" button.
+1. On the right, under projects, select the carrot to expand the options.
+1. Leave the Status as Triage.
+1. Choose the Area the task applies to.
+1. Choose the primary Team responsible for the task.
+1. Leave the Cycle blank.
+1. Choose an appropriate Start and End date.
+1. If applicable, go back to the affected Project and add to the Task List.
+
 Things to consider when creating a Defect;
 
+* Be as precise as possible.
+* Include steps to reproduce! This is very important in diagnosing the defect.
+* Include error logs or stacktraces.
+* Include screenshots.
+* Include information that may be hidden or obscure.
+* Think of who will be reading it and ensure your description is easy to follow.
+
 ## Creating Decisions
+
+1. Select the "New issue" button.
+1. Select the Decision template ("Get started" button).
+1. Enter in a Title. Keep the [DECISION] prefix.
+1. Be Sure that all areas are defined.
+1. Under the Projects section on the right, select the Cog, and choose "Infrastructure Working Group" under NEAR.
+1. Select "Submit new issue" button.
+1. On the right, under projects, select the carrot to expand the options.
+1. Leave the Status as Triage.
+1. Choose the Area the task applies to.
+1. Choose the primary Team responsible for the task.
+1. Leave the Cycle blank.
+1. Choose an appropriate Start and End date.
 
 Things to consider when creating a decision;
 
@@ -94,6 +134,7 @@ Things to consider when creating a decision;
 * Is the likely outcome another narrower decision? Include that potential outcome.
 
 ## Project & Tasks Workflow
+
 
 ## Defect Workflow
 
