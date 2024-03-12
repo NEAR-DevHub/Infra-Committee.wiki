@@ -32,7 +32,22 @@ The basic structure is one of "issues" -- the generic Github item type -- config
 3. The Project Team plans what Projects and Tasks are the highest priority for the current Cycle.
 
 ## Creating & Tracking Projects
-* Things to consider when defining a project;
+
+1. Select the "New Issue" button on the Issues page.
+2. Select the Project template ("Get started" button).
+3. Add a Title. Keep the [PROJECT] label.
+4. Fill out as many details as possible. Call out other participants to add more details if needed.
+5. Under Task List, select the task list button in the tool bar. This makes it easier to add linked tasks later.
+6. Select the Infrastructure Working Group at NEAR project on the right.
+7. Select the "Submit new issue" button.
+8. Select the carrot under Projects and set the status to "Project".
+9. Select the correct Area the project will cover.
+10. Select the primary Team for the project.
+11. Leave the cycle blank for now.
+12. Choose a Start and End date. This can be an estimate and can be changed later.
+
+Things to consider when defining a project;
+
 * What needs to be accomplished to complete the project?
 * Is the scope defined enough to be a reasonable effort within the time and budget requested?
 * Are there enough details, requirements, and/or specifications to accomplish this project?
@@ -40,7 +55,14 @@ The basic structure is one of "issues" -- the generic Github item type -- config
 * What is the acceptable quality or measurement that defines completion?
 
 ## Creating & Tracking Tasks
+
+After creating a project, you will need one or more tasks that show how the project will be completed.
+
+1. Select the "New issue" button.
+
+
 Things to consider when creating a task;
+
     - Are there any other dependencies or other tasks required before this task can be started?
     - Is this task a reasonable amount of effort within the overall time specified?
     - Are there enough details for a resource to accomplish this task?
@@ -49,7 +71,9 @@ Things to consider when creating a task;
 ## Creating & Tracking Issues
 
 ## Creating a Tracking Decisions
+
 Things to consider when creating a decision;
+
 * Is the summary clear enough to make a solid decision? Is it really one decision or does it need to be broken up?
 * Is the solution or outcome limited? Is this communicated in the decision? If looking for proposals for solutions, you should communicate that upfront! Otherwise, list the limited potential solutions.
 * Is the likely outcome another narrower decision? Include that potential outcome.
