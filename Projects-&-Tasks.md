@@ -31,7 +31,7 @@ The basic structure is one of "issues" -- the generic Github item type -- config
 2. Tasks are submitted in Triage and linked under that Project with a Task List, outlining the specific steps required to accomplish the Project.
 3. The Project Team plans what Projects and Tasks are the highest priority for the current Cycle.
 
-## Creating & Tracking Projects
+## Creating Projects
 
 1. Select the "New Issue" button on the Issues page.
 2. Select the Project template ("Get started" button).
@@ -45,6 +45,8 @@ The basic structure is one of "issues" -- the generic Github item type -- config
 10. Select the primary Team for the project.
 11. Leave the cycle blank for now.
 12. Choose a Start and End date. This can be an estimate and can be changed later.
+13. After creating tasks, you can return to the project to add tasks.
+14. Use the search under the task list to find and select child tasks.
 
 Things to consider when defining a project;
 
@@ -54,12 +56,23 @@ Things to consider when defining a project;
 * Are there milestones or goals identified? Agreements on when these will be reported?
 * What is the acceptable quality or measurement that defines completion?
 
-## Creating & Tracking Tasks
+## Creating Tasks
 
 After creating a project, you will need one or more tasks that show how the project will be completed.
 
 1. Select the "New issue" button.
-
+1. Select the Task template ("Get started" button).
+1. Enter in a Title. Keep the [TASK] prefix.
+1. Fill out as many of the details as you can. Comment other participants to add details as needed.
+1. Under the Projects section on the right, select the Cog, and choose "Infrastructure Working Group" under NEAR.
+1. Select "Submit new issue" button.
+1. On the right, under projects, select the carrot to expand the options.
+1. Leave the Status as Triage.
+1. Choose the Area the task applies to.
+1. Choose the primary Team responsible for the task.
+1. Leave the Cycle blank.
+1. Choose an appropriate Start and End date.
+1. You can return to the project to add these tasks under the task list.
 
 Things to consider when creating a task;
 
@@ -68,9 +81,11 @@ Things to consider when creating a task;
     - Are there enough details for a resource to accomplish this task?
     - Does this task block other tasks as a requirement or fall within a specified order? Is it linked to those other tasks?
 
-## Creating & Tracking Issues
+## Creating Defects
 
-## Creating a Tracking Decisions
+Things to consider when creating a Defect;
+
+## Creating Decisions
 
 Things to consider when creating a decision;
 
@@ -78,13 +93,9 @@ Things to consider when creating a decision;
 * Is the solution or outcome limited? Is this communicated in the decision? If looking for proposals for solutions, you should communicate that upfront! Otherwise, list the limited potential solutions.
 * Is the likely outcome another narrower decision? Include that potential outcome.
 
-## Nesting Items Under a Project
+## Project & Tasks Workflow
 
-## Project Workflow
-
-## Task Workflow
-
-## Issue Workflow
+## Defect Workflow
 
 ## Decision Workflow
 
