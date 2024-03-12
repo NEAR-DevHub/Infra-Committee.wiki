@@ -76,10 +76,10 @@ After creating a project, you will need one or more tasks that show how the proj
 
 Things to consider when creating a task;
 
-    - Are there any other dependencies or other tasks required before this task can be started?
-    - Is this task a reasonable amount of effort within the overall time specified?
-    - Are there enough details for a resource to accomplish this task?
-    - Does this task block other tasks as a requirement or fall within a specified order? Is it linked to those other tasks?
+* Are there any other dependencies or other tasks required before this task can be started?
+* Is this task a reasonable amount of effort within the overall time specified?
+* Are there enough details for a resource to accomplish this task?
+* Does this task block other tasks as a requirement or fall within a specified order? Is it linked to those other tasks?
 
 ## Creating Defects
 
