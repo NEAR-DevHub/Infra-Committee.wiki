@@ -1,4 +1,3 @@
-# Infrastructure Working Group
 The purpose of this working group is to support the NDC Infrastructure Committee.
 
 ## Goals & Directives
