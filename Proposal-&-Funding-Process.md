@@ -47,7 +47,7 @@ _This is an interim process while the Committee works on better tooling._
 * The community will be invited to make comments and provide attestations in the Discussion.
 
 ## 3. Committee Review
-* The proposal will be in committee review for 14 - 21 days (depending on how many questions or corrections are required).
+* The proposal will be in committee review for 7 - 21 days (depending on how many questions or corrections are required).
 * Proposals may require further clarification. These will be added as comments on the proposal document. Please respond to comments in a timely manner. Failure to respond will result in the voting on the proposal to be delayed.
 * The committee may invite submitters to a committee meeting for questions or to make a presentation.
 * Committee Members will update the Committee private Google Sheet column to designate the review is complete, feedback was requested, or the member wants more info in the proposal (usually because there was insufficient details).
