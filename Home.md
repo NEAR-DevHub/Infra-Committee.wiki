@@ -4,8 +4,8 @@ Welcome to the Infrastructure-Working-Group wiki! This houses information about 
 The interim process involves a combination of Github, Google Docs, and Zendesk for participation of the committee members, the working group, ecosystem partners, and the community.
 
 * Committee and Infra Working Group meeting notes will be posted in Discussions for transparency and comments.
-* Requests For Proposals (RFPs) will be posted in the Discussion Important category so ecosystem partners can make proposals for them.
-* RFP debates or discussions can be created in the RFPs category of Discussions.
+* Requests For Proposals (RFPs) will be posted in Discussions so ecosystem partners can make proposals for them.
+* RFP debates or discussions will happen in the same thread as the RFP.
 * Regular Blog Posts will be posted in the Announcements category of Discussions. These will often be linked to social media posts.
 * Decisions are created in this Github Repo. There is an Issue template for Decisions.
 * Proposals involve a manual process. See below.
