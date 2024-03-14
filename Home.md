@@ -9,7 +9,7 @@ The interim process involves a combination of Github, Google Docs, and Zendesk f
 * Regular Blog Posts will be posted in the Announcements category of Discussions. These will often be linked to social media posts.
 * Decisions are created in this Github Repo. There is an Issue template for Decisions.
 * Proposals involve a manual process. See below.
-* Proposal debates or discussions can be created in the Proposals category in Discussions.
+* Proposal debates or discussions will be created in the Proposals category in Discussions.
 * Projects are created in this Github Repo. There is an issue template for Projects. There is a linked Github Project (see tab) to organize tasks, projects, and a roadmap.
 * Tasks are created in this Github Repo and linked via a Task List to the appropriate Project. There is an Issue template for Tasks.
 * Defects are created in this Github Repo and attached to a Task List in an appropriate Project. There is an Issue template for Defects. Defects are Project-centric based on a solution.
