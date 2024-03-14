@@ -8,7 +8,7 @@ _This is an interim process while the Committee works on better tooling._
 * Folders containing proposals will eventually be opened as "view only" for the public and linked to a Github Discussion on this repo.
 * The [Proposal Status Google Sheet](https://docs.google.com/spreadsheets/d/1sjUgUnY_Ufw8RjfUFj5K2RM6gYC3XBRVu1iYXzD3cBQ/edit?usp=sharing) (view only).
 
-## Status Google Sheet
+### Status Google Sheet
 * **RFP Link** = if the proposal was in response to an RFP, a link should be listed here pointing back to the announcement on this Github repo Discussions.
 * **Category** = Area the proposal covers; RPC Nodes, Wallets, Indexers, Oracles, Relayers, etc. 
 * **Summary** = a brief overview of the proposal
@@ -20,7 +20,7 @@ _This is an interim process while the Committee works on better tooling._
 * (Approved) **Payment Status** = where the process is regarding disbursement of funds.
 
 ## 1. Creating The Proposal
-* Contact the Working Group Admins on our [Telegram](https://t.me/+gTwu6E3xT5RhMWEx) group to start the process.
+* Contact the Working Group Admins on our [Telegram](https://t.me/ic_requests) group to start the process.
 * Admins will create a Telegram group for your company / team as "IC <> [company / team name]". Admins will invite other Working Group members to help coordinate.
 * You will be sent a link to setup your Team and Team members in our Airtable CRM. The process cannot proceed until this is completed.
 * Include the email addresses for all team members you want to have access to the Google folder. These emails should be "Google compatible".
@@ -36,7 +36,7 @@ _This is an interim process while the Committee works on better tooling._
 * The proposal folder will be moved to the Working Group Review status folder.
 * An Admin will move the row to the WG Review tab of the Proposal Status Google Sheet.
 
-## 2. Working Group
+## 2. Working Group Review
 * The Working Group members will review the proposal and ask for any updates or corrections. 
 * Once the proposal has finished the Working Group review, the proposal folder will be moved to Ready To Review status folder.
 * An Admin will move the row to the In Comm Review tab of the Proposal Status Google Sheet.
