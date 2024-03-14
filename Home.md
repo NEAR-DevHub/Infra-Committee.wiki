@@ -16,6 +16,7 @@ The interim process involves a combination of Github, Google Docs, and Zendesk f
 * Outages should be reported via the Zendesk process. See below.
 
 ## Submit a Proposal
+See the [[ | Wiki]] article.
 
 ## Report an Outage
 
