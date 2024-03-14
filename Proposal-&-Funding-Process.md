@@ -4,7 +4,7 @@ _This is an interim process while the Committee works on better tooling._
 ## Workflow
 * Proposals are created as a Google Document in a Google Folder.
 * Proposals move through the process with status of; New --> Working Group Review --> Committee Review --> Ready For Voting --> Approved / Rejected --> Funded.
-* There are top level folders for each status. As status changes, the company / team folders are moved to the appropriate status folder.
+* There are top level folders for each status. As status changes, the proposal folder is moved to the appropriate status folder.
 * Folders containing proposals will eventually be opened as "view only" for the public and linked to a Github Discussion on this repo.
 * The [Proposal Status Google Sheet](https://docs.google.com/spreadsheets/d/1sjUgUnY_Ufw8RjfUFj5K2RM6gYC3XBRVu1iYXzD3cBQ/edit?usp=sharing) (view only).
 
@@ -24,6 +24,7 @@ _This is an interim process while the Committee works on better tooling._
 * Admins will create a Telegram group for your company / team as "IC <> [company / team name]". Admins will invite other Working Group members to help coordinate.
 * You will be sent a link to setup your Team and Team members in our Airtable CRM. The process cannot proceed until this is completed.
 * Include the email addresses for all team members you want to have access to the Google folder. These emails should be "Google compatible".
+* Include the Github username for each member you want to have access to the Github repo. This will be used later if your proposal is approved.
 * Admins will create a folder for your team and link you to the Google Drive folder.
 * Initially permissions will be restricted. Only your team, Working Group members, and Committee members will have access to edit this folder and proposal.
 * Please do not change the folder name. You can contact an Admin to update if needed.
@@ -42,8 +43,7 @@ _This is an interim process while the Committee works on better tooling._
 * An Admin will move the row to the In Comm Review tab of the Proposal Status Google Sheet.
 * An Admin will copy the row to the private Committee Google Sheet on the Ready For Review tab.
 * The Committee will be informed your proposal is ready to review.
-* An Admin will set the permissions so the public can view the proposal.
-* An Admin will publish this link via a Discussion on this Github repo.
+* An Admin will publish the View Only link via a Discussion on this Github repo.
 * The community will be invited to make comments and provide attestations in the Discussion.
 
 ## 3. Committee Review
