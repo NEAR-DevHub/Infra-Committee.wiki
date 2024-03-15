@@ -21,7 +21,3 @@ See the [[Wiki | Proposal-&-Funding-Process]] article.
 ## Report an Outage
 
 # The Workflow
-
-# How To Participate
-
-# How To Secure Funding
