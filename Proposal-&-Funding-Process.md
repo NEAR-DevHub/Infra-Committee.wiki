@@ -57,7 +57,7 @@ _This is an interim process while the Committee works on better tooling._
 * An Admin will move the row to the Voting tab of the Proposal Status Google Sheet.
 * An Admin will move the row to Ready For Voting in the Committee private Google Sheet.
 
-## 4. Voting
+## 4. Voting On Proposals
 * Votes are called every two weeks.
 * The Committee members vote async inside a Committee private Google Sheet on the Ready For Voting tab.
 * If Committee or Working Group members must take actions on a proposal, an Admin will move the row on the Committee private Google Sheet to the Action Needed tab. It will remain there until all tasks are complete.
@@ -79,7 +79,17 @@ _This is an interim process while the Committee works on better tooling._
 * An Admin will note the date of approval on the row added to the Budget Tracking tab.
 * An Admin will note the total amount of currency or NEAR awarded and any notes on vesting on the row added to the Budget Tracking tab.
 
-## Funding
+## 5. Request For Proposals (RFP)
+* The Committee or ecosystem partners can post an RFP into the Discussions area of this Github repo.
+* Community members, other partners, Working Group members, and Committee Members may ask for clarifications or modifications. These should be made to the original post as requested.
+* Interested parties follow the proposal process outlined above, linking to the RFP at the top of the proposal.
+* An RFP should contain a start date and deadline date for submissions.
+* An RFP should contain sufficient technical details and user stories as required to build a solution adequate to the problem.
+* An Admin will sort proposals for RFPs in the Committee private Google Sheet.
+* The proposal that nets the most votes wins.
+* Each Committee Member will choose one of the proposals as Approved.
+
+## 6. Funding
 * The Working Group will coordinate with NEAR Foundation finance to disburse funds.
 * You will be asked to verify your identity.
 * You will be required to complete the NEAR Foundations verification process.
