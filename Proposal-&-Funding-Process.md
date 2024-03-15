@@ -8,7 +8,7 @@ _This is an interim process while the Committee works on better tooling._
 * Folders containing proposals will eventually be opened as "view only" for the public and linked to a Github Discussion on this repo.
 * The [Proposal Status Google Sheet](https://docs.google.com/spreadsheets/d/1sjUgUnY_Ufw8RjfUFj5K2RM6gYC3XBRVu1iYXzD3cBQ/edit?usp=sharing) (view only).
 
-### Status Google Sheet
+### Proposal Status Google Sheet -- Key
 * **RFP Link** = if the proposal was in response to an RFP, a link should be listed here pointing back to the announcement on this Github repo Discussions.
 * **Category** = Area the proposal covers; RPC Nodes, Wallets, Indexers, Oracles, Relayers, etc. 
 * **Summary** = a brief overview of the proposal
