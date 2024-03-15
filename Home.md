@@ -19,5 +19,4 @@ The interim process involves a combination of Github, Google Docs, and Zendesk f
 See the [[Wiki | Proposal-&-Funding-Process]] article.
 
 ## Report an Outage
-
-# The Workflow
+Coming soon...
