@@ -1,4 +1,4 @@
-The purpose of this working group is to support the NDC Infrastructure Committee.
+The purpose of this working group is to support the Infrastructure Committee.
 
 ## Goals & Directives
 Improving the performance, availability, and reliability of the NEAR ecosystem infrastructure by;
