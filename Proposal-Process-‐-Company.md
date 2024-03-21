@@ -1,11 +1,11 @@
-# The Proposal & Funding Process
+# The Proposal Process
 _This is an interim process while the Committee works on better tooling._
 
 ## Workflow
 * Proposals are created as a Google Document in a Google Folder.
 * Admins move Proposals through the process with status of; New --> Working Group Review --> Committee Review --> Ready For Voting --> Approved / Rejected --> Funded. Admins keep everyone apprised of what stage it is in.
 * Folders containing proposals will eventually be opened as "view only" for the public and linked to a Github Discussion on this repo.
-* The [Proposal Status Google Sheet](https://docs.google.com/spreadsheets/d/1sjUgUnY_Ufw8RjfUFj5K2RM6gYC3XBRVu1iYXzD3cBQ/edit?usp=sharing) (view only).
+* The [Proposal Status Google Sheet](https://docs.google.com/spreadsheets/d/1sjUgUnY_Ufw8RjfUFj5K2RM6gYC3XBRVu1iYXzD3cBQ/edit?usp=sharing) (view only) is available for anyone to see where a proposal is at in the process.
 
 ### Proposal Status Google Sheet -- Key
 * **RFP Link** = if the proposal was in response to an RFP, a link should be listed here pointing back to the announcement on this Github repo Discussions.
@@ -14,9 +14,6 @@ _This is an interim process while the Committee works on better tooling._
 * **Team** = the company or team making the proposal.
 * **Proposal Link** = link back to the document in the proposal folder on Google Drive.
 * **Discussion Link** = A link back to the Github Discussion in this repo.
-* **$ Requested** = the total budget requested.
-* (Approved) **2024 Budget** = The amount awarded.
-* (Approved) **Payment Status** = where the process is regarding disbursement of funds.
 
 ## 1. Initiate The Process (Proposal Pipeline)
 * Contact the Working Group Admins on our [Telegram](https://t.me/ic_requests) group to start the process.
