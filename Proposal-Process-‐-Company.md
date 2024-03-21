@@ -32,7 +32,9 @@ _This is an interim process while the Committee works on better tooling._
 * Admins will invite other team members you add to the CRM to the Telegram group.
 
 ## 1. Creating The Proposal
-* You will receive a post in the Telegram group linking to your Google Drive. It will contain the template for the proposal. Please try and fill out as much as possible. Add any sections you feel are missing or you want to include in your proposal.
+* You will receive a post in the Telegram group linking to your Google Drive. It will contain the template for the proposal.
+    * Please try and fill out as much as possible. Add any sections you feel are missing or you want to include in your proposal.
+    * You can include other supporting documents or presentations in this folder.
 * Once you feel the proposal is ready, please post in the Telegram group.
 
 ## 2. Working Group Review
