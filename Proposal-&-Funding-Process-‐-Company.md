@@ -3,8 +3,7 @@ _This is an interim process while the Committee works on better tooling._
 
 ## Workflow
 * Proposals are created as a Google Document in a Google Folder.
-* Proposals move through the process with status of; New --> Working Group Review --> Committee Review --> Ready For Voting --> Approved / Rejected --> Funded.
-* There are top level folders for each status. As status changes, the proposal folder is moved to the appropriate status folder.
+* Admins move Proposals through the process with status of; New --> Working Group Review --> Committee Review --> Ready For Voting --> Approved / Rejected --> Funded. Admins keep everyone apprised of what stage it is in.
 * Folders containing proposals will eventually be opened as "view only" for the public and linked to a Github Discussion on this repo.
 * The [Proposal Status Google Sheet](https://docs.google.com/spreadsheets/d/1sjUgUnY_Ufw8RjfUFj5K2RM6gYC3XBRVu1iYXzD3cBQ/edit?usp=sharing) (view only).
 
@@ -19,16 +18,25 @@ _This is an interim process while the Committee works on better tooling._
 * (Approved) **2024 Budget** = The amount awarded.
 * (Approved) **Payment Status** = where the process is regarding disbursement of funds.
 
-## 1. Creating The Proposal
+## 1. Initiate The Process (Proposal Pipeline)
 * Contact the Working Group Admins on our [Telegram](https://t.me/ic_requests) group to start the process.
 * Admins will create a Telegram group for your company / team as "IC <> [company / team name]". Admins will invite other Working Group members to help coordinate.
 * You will be sent a link to setup your Team and Team members in our Airtable CRM. The process cannot proceed until this is completed.
-* Include the email addresses for all team members you want to have access to the Google folder. These emails should be "Google compatible".
-* Include the Github username for each member you want to have access to the Github repo. This will be used later if your proposal is approved.
+    * Fill out the Team first!
+        * Team Type = your major or primary focus as a company / shop. Helps the committee search and find relevant teams for future projects.
+    * Fill out each Team Member next. Submit one form per member. After submitting a form, a button appears to "submit another".
+        * Include the email addresses for all team members you want to have access to the Google folder. These emails should be "Google compatible".
+        * Include the Github username for each member you want to have access to the Github repo. This will be used later if your proposal is approved.
+        * Feel free to add notes about who is the primary contact or other relevant details.
+
+## 1. Creating The Proposal
+* You will receive a post in the Telegram group linking to your Google Drive. It will contain the template for the proposal. Please try and fill out as much as possible. Add any sections you feel are missing or you want to include in your proposal.
+* Once you feel the proposal is ready, please post in the Telegram group.
+
+### Admin Steps
 * Admins will create a folder for your team and link you to the Google Drive folder.
 * Initially permissions will be restricted. Only your team, Working Group members, and Committee members will have access to edit this folder and proposal.
 * Please do not change the folder name. You can contact an Admin to update if needed.
-* There will be a proposal template inside for your team to fill out.
 * The proposal folder will be created in the New status folder.
 * An Admin will add a row to the New tab of the Proposal Status Google Sheet.
 
