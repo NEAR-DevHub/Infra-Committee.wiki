@@ -1,6 +1,10 @@
 # The Proposal Process
 _This is an interim process while the Committee works on better tooling._
 
+## Guidelines
+* Projects under $50k are likely to be reviewed by Admins and NF Ecosystem Success leaders and not presented to the council. These will follow a more standard NF process.
+* Budgets should be considered for one calendar year. If the project requires multiple years, please submit only the current year with expected milestones. You should mention in a separate section a summary of the multi-year plan.
+
 ## Workflow
 * Proposals are created as a Google Document in a Google Folder.
 * Admins move Proposals through the process with status of; New --> Working Group Review --> Committee Review --> Ready For Voting --> Approved / Rejected --> Funded. Admins keep everyone apprised of what stage it is in.
