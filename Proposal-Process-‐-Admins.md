@@ -38,19 +38,32 @@ Will be pinned at the top of the private Working Group Telegram group. This incl
 * Using the Airtable Team CRM, add all listed members via email address as editors on this folder.
 * Go back to the base Infra Comm Proposals folder and locate the **Infrastructure Committee Proposal Template** Google Doc. Open the Doc.
 * From the File menu, select "Make a copy". Select the newly created folder as the target and save. Close both documents.
-* Navigate back to the Team folder and select the share menu or icon to the right of the folder name.
-* Make a copy of the link to the folder.
-* In the Team Telegram group, announce the link with basic instructions to rename the file appropriately and fill out all sections. Inform the Team they can add any sections they feel are missing but try and fill out as many sections as is reasonable.
+* Make a copy of the share link for the folder.
+* In the Team Telegram group, announce the share link with basic instructions to rename the file appropriately and fill out all sections. 
+    * Inform the Team they can add any sections they feel are missing but try and fill out as many sections as is reasonable.
+* Inform the Team that the folder can contain other supporting documents or presentations.
 * Ask the Team to announce in the Team Telegram group when the initial draft is ready for Working Group Review.
+* Add a row to the New tab of the public Proposal Status Google sheet with Team, Category, and Summary. There are no other columns to enter at this time.
+    * Option: Include the RFP Link (back to the repo Discussions forum) if this proposal is in response to an RFP.
 
 ## 2. Working Group Review
+### Before Review
 * Once informed, you can move the folder from "1. New" to "2. Working Group Review".
+* Cut the proposal row from the **New** tab and paste into the next available row of the **WG Review** tab in the public Proposal Status Google sheet.
 * Let the other admins know this proposal is ready for Working Group Review in the Working Group Telegram channel.
 * Announce this status in the Team Telegram group.
-* Review the proposal for completeness. Think about what Committee Members might ask for and make comments for corrections, additions, or refinements. If comments are made, ask the Team to address in the Team Telegram group.
+* Review the proposal for completeness.
+   * Think about what Committee Members might ask for and make comments for corrections, additions, or refinements.
+   * If comments are made, ask the Team to address in the Team Telegram group.
+
+### After Review
 * Once everyone who wanted to review is satisfied with the proposal, it should move to Committee Review.
-* Announce that the proposal completed Working Group Review in the Team Telegram group.
-* Copy the share link for the proposal document directly. Create a new Discussion in the repo Discussions announcing the new proposal with a link back to the proposal.
+* Announce that the proposal completed Working Group Review and is now in Committee Review in the Team Telegram group.
+* Copy the share link for the proposal document directly.
+    * Create a new Discussion in the repo Discussions of the Github repo announcing the new proposal with a link back to the proposal.
+    * Copy this link into the Proposal Link column of the row in the New tab of the Public Proposal Status Google sheet.
+* Copy the repo Discussion link to the Discussion Link column of the row in the New tab of the Public Proposal Google sheet.
+* Enter the total budget requested in the "$ Requested" column of the proposal row in the public Proposal Status Google sheet.
 
 ## 3. Committee Review
 * Move the proposal folder from "2. Working Group Review" to "3. Committee Review".
