@@ -1,6 +1,8 @@
 # The Proposal Process
 _This is an interim process while the Committee works on better tooling._
 
+**Submitters** = Company, team, project, dev-entrepreneur, shop. etc. The submitter/s of the proposal.
+
 ## Guidelines
 * Projects under $50k are likely to be reviewed by Admins and NF Ecosystem Success leaders and not presented to the council. These will follow a more standard NF process.
 * Budgets should be considered for one calendar year. If the project requires multiple years, please submit only the current year proposal with expected milestones. Teams should mention in a separate section a summary of the multi-year plan.
