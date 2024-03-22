@@ -21,7 +21,7 @@ _This page is addressing Admins directly..._
 ### Terms
 * Team = Founder, Partner, Dev-Entrepreneur, Company, or Initiative and all members thereof.
 * Admin = Member of the Working Group responsible for shepherding proposals and RPPs through the process.
-* Private Committee Google Sheet = the Google sheet used to track reviews, voting, action items, and the budget.
+* Private Committee Google sheet = the Google sheet used to track reviews, voting, action items, and the budget by the Committee.
 
 ### Important Links
 Will be pinned at the top of the private Working Group Telegram group. This includes the Proposal folder and Airtable Team CRM forms.
@@ -34,7 +34,9 @@ Will be pinned at the top of the private Working Group Telegram group. This incl
 * Once the Team and Team Members are entered and the primary contact reaches out, add all Team Members to the Team Telegram Group.
 
 ## 1. Creating The Proposal
-* In the Proposal folder under the "1. New" status folder, create a new folder. This folder will include all Committee Members and Working Group members as editors. It will have a default permission of "viewable with link". Do not modify these standard permissions.
+* In the Proposal folder under the "1. New" status folder, create a new folder.
+    * This folder will include all Committee Members and Working Group members as editors. It will have a default permission of "viewable with link". Do not modify these standard permissions.
+    * Name the folder with the Team name.
 * Using the Airtable Team CRM, add all listed members via email address as editors on this folder.
 * Go back to the base Infra Comm Proposals folder and locate the **Infrastructure Committee Proposal Template** Google Doc. Open the Doc.
 * From the File menu, select "Make a copy". Select the newly created folder as the target and save. Close both documents.
@@ -57,16 +59,25 @@ Will be pinned at the top of the private Working Group Telegram group. This incl
    * If comments are made, ask the Team to address in the Team Telegram group.
 
 ### After Review
-* Once everyone who wanted to review is satisfied with the proposal, it should move to Committee Review.
 * Announce that the proposal completed Working Group Review and is now in Committee Review in the Team Telegram group.
-* Copy the share link for the proposal document directly.
-    * Create a new Discussion in the repo Discussions of the Github repo announcing the new proposal with a link back to the proposal.
-    * Copy this link into the Proposal Link column of the row in the New tab of the Public Proposal Status Google sheet.
-* Copy the repo Discussion link to the Discussion Link column of the row in the New tab of the Public Proposal Google sheet.
-* Enter the total budget requested in the "$ Requested" column of the proposal row in the public Proposal Status Google sheet.
+* Create a new Discussion in the repo Discussions of the Github repo announcing the new proposal with a link back to the proposal document (not the folder!).
+* Update the proposal row on the **WG Review** tab of the public Proposal Status Google sheet;    
+    * Copy the document share link (not folder link) into the Proposal Link column of the row.
+    * Copy the repo Discussion link to the Discussion Link column of the row.
+    * Enter the total budget requested in the "$ Requested" column of the row.
 
 ## 3. Committee Review
 * Move the proposal folder from "2. Working Group Review" to "3. Committee Review".
+* Copy the row from the **WG Review** tab of the public Proposal Status Google sheet to the **Ready to Review** tab of the private Committee Google sheet.
+    * Ensure the each member has the review status drop down for that row.
+* Move the row from the **WG Review** tab of the public Proposal Status Google sheet to the **In Comm Review** tab.
+* Announce the availability of a new item as ready to review in the Infrastructure Committee Telegram group.
+
+### Reviewers Select Yellow - Feedback
+
+### Reviewers Select Red - More Info
+
+### Reviewers Select Green - Reviewed
 
 ## 4. Voting On Proposals
 
