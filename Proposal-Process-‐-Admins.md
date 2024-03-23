@@ -19,9 +19,9 @@ _This page is addressing Admins directly..._
 * **$ Requested** = The amount in fiat, tokens, or stablecoins requested for the current calendar year.
 
 ### Terms
-* Team = Founder, Partner, Dev-Entrepreneur, Company, or Initiative and all members thereof.
-* Admin = Member of the Working Group responsible for shepherding proposals and RPPs through the process.
-* Private Committee Google sheet = the Google sheet used to track reviews, voting, action items, and the budget by the Committee.
+* **Submitters** = Company, team, project, dev-entrepreneur, shop. etc. The submitter/s of the proposal.
+* **Admin** = Member of the Working Group responsible for shepherding proposals and RPPs through the process.
+* **Private Committee Google sheet** = the Google sheet used to track reviews, voting, action items, and the budget by the Committee.
 
 ### Important Links
 Will be pinned at the top of the private Working Group Telegram group. This includes the Proposal folder and Airtable Team CRM forms.
