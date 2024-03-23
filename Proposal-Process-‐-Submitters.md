@@ -20,7 +20,7 @@ _This is an interim process while the Committee works on better tooling._
 * **Team** = the company or team making the proposal.
 * **Proposal Link** = link back to the document in the proposal folder on Google Drive.
 * **Discussion Link** = A link back to the Github Discussion in this repo.
-* **$$ Requested** The total (in US dollars) budget requested.
+* **$$ Requested** = The total (in US dollars) budget requested.
 
 ## 1. Initiate The Process (Proposal Pipeline)
 * Contact the Working Group Admins on our [Telegram](https://t.me/ic_requests) group to start the process.
