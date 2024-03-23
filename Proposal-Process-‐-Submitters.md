@@ -76,13 +76,3 @@ _This is an interim process while the Committee works on better tooling._
 * In some cases, the Committee will reject a proposal with notes on what they would consider if resubmitted.
 * In other cases, the Committee may reject a proposal with no desired resubmission.
 * The outcome and relevant notes will be included in the same Google proposal document.
-
-## 5. Request For Proposals (RFP)
-* The Committee or ecosystem partners can post an RFP into the Discussions area of this Github repo.
-* Community members, other partners, Working Group members, and Committee Members may ask for clarifications or modifications.
-    * These should be made to the original post as requested.
-* Interested parties follow the proposal process outlined above, linking to the RFP at the top of the proposal.
-* An RFP should contain a start date and deadline date for submissions.
-* An RFP should contain sufficient technical details and user stories as required to build a solution adequate to the problem.
-* Voting proceeds as normal expect Committee Members vote on __one__ proposal they feel best implements the solution.
-* The Approved proposal is the one that nets the most votes.
