@@ -19,7 +19,7 @@ _This page is addressing Admins directly..._
 * **$ Requested** = The amount in fiat, tokens, or stablecoins requested for the current calendar year.
 
 ### Terms
-* **Submitters** = Company, team, project, dev-entrepreneur, shop. etc. The submitter/s of the proposal.
+* **Team** = Company, team, project, dev-entrepreneur, shop. etc. The submitter/s of the proposal.
 * **Admin** = Member of the Working Group responsible for shepherding proposals and RPPs through the process.
 * **Private Committee Google sheet** = the Google sheet used to track reviews, voting, action items, and the budget by the Committee.
 
@@ -30,10 +30,10 @@ Will be pinned at the top of the private Working Group Telegram group. This incl
 * Regularly check the [IC_Requests Telegram Group](https://t.me/ic_requests) for requests to begin the process.
 * Once a Team requests to begin, create a new Telegram group with the name "IC <> [Team Name]".
 * Invite the primary contact who reached out in the IC_Requests Telegram group.
-* Inside the Team Telegram group, send the links for the Airtable Team CRM forms. Instructions are in the **Proposal Process - Company** Wiki page. Ask the primary contact to let you know when this is complete in the Team Telegram group.
+* Inside the Team Telegram group, send the links for the Airtable Team CRM forms. Instructions are in the **Proposal Process - Team** Wiki page. Ask the primary contact to let you know when this is complete in the Team Telegram group.
 * Once the Team and Team Members are entered and the primary contact reaches out, add all Team Members to the Team Telegram Group.
 
-## 1. Creating The Proposal
+## 2. Creating The Proposal
 * In the Proposal folder under the "1. New" status folder, create a new folder.
     * This folder will include all Committee Members and Working Group members as editors. It will have a default permission of "viewable with link". Do not modify these standard permissions.
     * Name the folder with the Team name.
@@ -42,13 +42,13 @@ Will be pinned at the top of the private Working Group Telegram group. This incl
 * From the File menu, select "Make a copy". Select the newly created folder as the target and save. Close both documents.
 * Make a copy of the share link for the folder.
 * In the Team Telegram group, announce the share link with basic instructions to rename the file appropriately and fill out all sections. 
-    * Inform the Team they can add any sections they feel are missing but try and fill out as many sections as is reasonable.
+    * Inform the Team they can add any sections they feel are missing but try and fill out as many sections as possible.
 * Inform the Team that the folder can contain other supporting documents or presentations.
 * Ask the Team to announce in the Team Telegram group when the initial draft is ready for Working Group Review.
 * Add a row to the New tab of the public Proposal Status Google sheet with Team, Category, and Summary. There are no other columns to enter at this time.
     * Option: Include the RFP Link (back to the repo Discussions forum) if this proposal is in response to an RFP.
 
-## 2. Working Group Review
+## 3. Working Group Review
 ### Before Review
 * Once informed, you can move the folder from "1. New" to "2. Working Group Review".
 * Cut the proposal row from the **New** tab and paste into the next available row of the **WG Review** tab in the public Proposal Status Google sheet.
@@ -66,23 +66,32 @@ Will be pinned at the top of the private Working Group Telegram group. This incl
     * Copy the repo Discussion link to the Discussion Link column of the row.
     * Enter the total budget requested in the "$ Requested" column of the row.
 
-## 3. Committee Review
+## 4. Committee Review
 * Move the proposal folder from "2. Working Group Review" to "3. Committee Review".
 * Copy the row from the **WG Review** tab of the public Proposal Status Google sheet to the **Ready to Review** tab of the private Committee Google sheet.
-    * Ensure the each member has the review status drop down for that row.
-* Move the row from the **WG Review** tab of the public Proposal Status Google sheet to the **In Comm Review** tab.
+    * Ensure that each member has the review status drop down for that row.
+* Cut the row from the **WG Review** tab of the public Proposal Status Google sheet and paste in the **In Comm Review** tab.
 * Announce the availability of a new item as ready to review in the Infrastructure Committee Telegram group.
 
 ### Reviewers Select Yellow - Feedback
+_This denotes a Committee Member has questions or other feedback they want addressed_
+* Inform the Team in that Telegram group there is feedback waiting for them to address.
+* Once addressed, reset all Yellow statuses of Committee Members.
+* Announce in the Infrastrucutre Committee Telegram group that the proposal is ready for review again.
+* Repeat this process until all Committee Members have selected Reviewed (green).
 
 ### Reviewers Select Red - More Info
+_This denotes a Committee Member is not satisified with the proposal overall and would like major revisions._
+* Inform the Team in that Telgram group that one or more Committee Members would like them to revisit the proposal with the guidance provided.
+* Once addressed, reset all Red statuses of Committee Members.
+* Announce in the Infrastructure Committee Telegram gorup that the proposal is ready for review again.
+* Repeat this process until all Committee Members have selected Reviewed (green).
 
 ### Reviewers Select Green - Reviewed
+* Once all reviewers have selected Reviewed (green), the proposal is Ready to Vote.
 
-## 4. Voting On Proposals
+## 5. Voting On Proposals
 
 ### Rejected Proposals
 
 ### Approved Proposals
-
-## 5. Request For Proposals (RFP)

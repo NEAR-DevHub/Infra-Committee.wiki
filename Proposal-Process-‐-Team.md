@@ -1,7 +1,7 @@
 # The Proposal Process
 _This is an interim process while the Committee works on better tooling._
 
-**Submitters** = Company, team, project, dev-entrepreneur, shop. etc. The submitter/s of the proposal.
+**Team** = Company, team, project, dev-entrepreneur, shop. etc. The submitter/s of the proposal.
 
 ## Guidelines
 * Projects under $50k are likely to be reviewed by Admins and NF Ecosystem Success leaders and not presented to the council. These will follow a more standard NF process.
@@ -34,13 +34,13 @@ _This is an interim process while the Committee works on better tooling._
         * Feel free to add notes about who is the primary contact or other relevant details.
 * Admins will invite other team members you add to the CRM to the Telegram group.
 
-## 1. Creating The Proposal
+## 2. Creating The Proposal
 * You will receive a post in the Telegram group linking to your Google Drive. It will contain the template for the proposal.
     * Please try and fill out as much as possible. Add any sections you feel are missing or you want to include in your proposal.
     * You can include other supporting documents or presentations in this folder.
 * Once you feel the proposal is ready, please post in the Telegram group.
 
-## 2. Working Group Review
+## 3. Working Group Review
 * An Admin will add a post to the Github Discussion announcing this status change.
 * An Admin will post this status to your Telegram group.
 * The Working Group members will review the proposal and ask for any updates or corrections.
@@ -49,7 +49,7 @@ _This is an interim process while the Committee works on better tooling._
 * All relevant links will be added to the public Proposal Status Google Sheet.
 * Once the Working Group review is complete, it moves to the next stage; Committee Review.
 
-## 3. Committee Review
+## 4. Committee Review
 * An Admin will add a post to the Github Discussion announcing this status change.
 * An Admin will post this status to your Telegram group.
 * The Committee will be informed your proposal is ready to review.
@@ -59,7 +59,7 @@ _This is an interim process while the Committee works on better tooling._
 * The committee may invite submitters to a committee meeting for questions or to make a presentation. You will be informed and given the opportunity to prepare beforehand.
 * Once all Committee Members have reviewed the proposal, it's ready to move to the Ready to Vote stage.
 
-## 4. Voting On Proposals
+## 5. Voting On Proposals
 * An Admin will add a post to the Github Discussion announcing this status change.
 * An Admin will post this status to your Telegram group.
 * The Committee Members vote async and privately.
@@ -76,3 +76,4 @@ _This is an interim process while the Committee works on better tooling._
 * In some cases, the Committee will reject a proposal with notes on what they would consider if resubmitted.
 * In other cases, the Committee may reject a proposal with no desired resubmission.
 * The outcome and relevant notes will be included in the same Google proposal document.
+ 
