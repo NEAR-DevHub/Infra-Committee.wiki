@@ -45,13 +45,14 @@ Will be pinned at the top of the private Working Group Telegram group. This incl
     * Inform the Team they can add any sections they feel are missing but try and fill out as many sections as possible.
 * Inform the Team that the folder can contain other supporting documents or presentations.
 * Ask the Team to announce in the Team Telegram group when the initial draft is ready for Working Group Review.
-* Add a row to the New tab of the public Proposal Status Google sheet with Team, Category, and Summary. There are no other columns to enter at this time.
+* Add a row to the New tab of the public Proposal Status Google sheet with Team, Category, and Summary. Note: There are no columns for the proposal or discussion link until it is moved into Committee Review.
     * Option: Include the RFP Link (back to the repo Discussions forum) if this proposal is in response to an RFP.
 
 ## 3. Working Group Review
 ### Before Review
 * Once informed, you can move the folder from "1. New" to "2. Working Group Review".
-* Cut the proposal row from the **New** tab and paste into the next available row of the **WG Review** tab in the public Proposal Status Google sheet.
+* Cut the proposal row from the **New** tab and paste into the next available row of the **WG Review** tab in the public Proposal Status Google sheet. Note: There are no columns for the proposal or discussion link until it is moved into Committee Review.
+* Copy the proposal row from the **WG Review** tab and put in the review tab of the Working Group Review Google sheet.
 * Let the other admins know this proposal is ready for Working Group Review in the Working Group Telegram channel.
 * Announce this status in the Team Telegram group.
 * Review the proposal for completeness.
