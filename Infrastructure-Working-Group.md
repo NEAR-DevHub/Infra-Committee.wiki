@@ -8,14 +8,14 @@ Improving the performance, availability, and reliability of the NEAR ecosystem i
 
 ## Common Activities
 - Conducting weekly Working Group meetings with projects and partners to coordinate projects, decisions, and tasking.
-- Conducting bi-monthly Funding & Voting meetings for the Infrastructure Committee to decide on proposals.
+- Conducting bi-monthly committee meetings to facilitate strategy discussions, oversight, and current status.
 - Tallying votes and coordinating the distribution of funds.
 - Managing a Github Project with linked repo that tracks Working Group projects, decisions, and tasks including a projected Roadmap for public consumption.
 - Managing and facilitating a discussion forum on the Working Group Github repo for community input, questions, answers, announcements, and meeting notes.
-- Managing a process for the Funding and Proposal request process coordinating funding status back to the Working Group projects.
+- Managing a process for the Funding and Proposal request process coordinating funding status to the committee and the community.
 - Managing and facilitating a discussion forum on the Funding and Proposal repo for the debate and discussion of RFPs and proposals.
 - Inviting appropriate project and partner team members to appropriate meetings to help with managing projects and tasking.
-- Helping review and refine proposals for clarity, conformity, and thoroughness towards gathering good information so the Voting Members can make conscientious decisions.
+- Helping review and refine proposals for clarity, conformity, and thoroughness towards gathering good information so the voting Members can make conscientious decisions.
 - Gathering project status and budget expenditure reports for reporting on the Working Group Github discussion forums.
 
 ## Working Group Members
