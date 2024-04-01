@@ -23,6 +23,8 @@ Improving the performance, availability, and reliability of the NEAR ecosystem i
 * Product Manager - Gautham Ravi, Sr. Product Manager, Pagoda
 * Project Manager - Trentin C Bergeron, Sr. Technical Program Manager, Pagoda
 * Technical BD - Vikas Pandey, Success & Partner Engineering, NEAR Foundation
+* Technical Advisor - Robert Tsia, SRE Manager, Pagoda
+* Technical Advisor - Ernesto Cejas Padilla, Sr. SRE, Pagoda
 * Technical Advisor - Firat Sertgoz, Engineering Manager, Pagoda
 * Technical Advisor - Patrick Engvall, Sr. Engineer, Pagoda
 * Technical Advisor - Pierre Leguen, Software Engineer, NEAR Foundation Finance
