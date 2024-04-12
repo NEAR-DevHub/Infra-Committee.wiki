@@ -1,1 +1,1 @@
-## [Report Issue or Outage!](https://near-infra.zendesk.com)
+### <a href="https://near-infra.zendesk.com" target="_blank">Report an Issue or Outage!</a>
