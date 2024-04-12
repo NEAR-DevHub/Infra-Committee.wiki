@@ -1,1 +1,1 @@
-### <a href="https://near-infra.zendesk.com" target="_blank">Report an Issue or Outage!</a>
+<a href="https://near-infra.zendesk.com" target="_blank">Report an Issue or Outage!</a> (right click to open in new tab or window)
