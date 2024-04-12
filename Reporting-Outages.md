@@ -1,1 +1,1 @@
-TBD
+## [Report Issue or Outage!](https://near-infra.zendesk.com)
