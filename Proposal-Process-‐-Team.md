@@ -41,13 +41,7 @@ _This is an interim process while the Committee works on better tooling._
 * Once you feel the proposal is ready, please post in the Telegram group.
 
 ## 3. Working Group Review
-* An Admin will add a post to the Github Discussion announcing this status change.
-* An Admin will post this status to your Telegram group.
-* The Working Group members will review the proposal and ask for any updates or corrections.
-* The proposal will be in Working Group Review for 1 - 3 days.
-* The community will be invited to make comments and provide attestations in the Discussion at this stage.
-* All relevant links will be added to the public Proposal Status Google Sheet.
-* Once the Working Group review is complete, it moves to the next stage; Committee Review.
+* The Working Group members will do a spot review of the proposal and ask for any updates or corrections.
 
 ## 4. Committee Review
 * An Admin will add a post to the Github Discussion announcing this status change.
