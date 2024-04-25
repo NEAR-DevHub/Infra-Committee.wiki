@@ -5,7 +5,7 @@ _This page is addressing Admins directly..._
 
 ## Workflow
 * Proposals are created as a Google Document in a Google Folder.
-* Admins move Proposals through the process with status of; New --> Working Group Review --> Committee Review --> Ready For Voting --> Approved / Rejected --> Funded. Admins keep everyone apprised of what stage it is in.
+* Admins move Proposals through the process with status of; Committee Review --> Ready For Voting --> Approved / Rejected --> Funded. Admins keep everyone apprised of what stage it is in.
 * Folders containing proposals will eventually be opened as "view only" for the public and linked to a Github Discussion on this repo.
 * The [Proposal Status Google Sheet](https://docs.google.com/spreadsheets/d/1sjUgUnY_Ufw8RjfUFj5K2RM6gYC3XBRVu1iYXzD3cBQ/edit?usp=sharing) (view only) is available for anyone to see where a proposal is at in the process.
 
@@ -45,33 +45,31 @@ Will be pinned at the top of the private Working Group Telegram group. This incl
     * Inform the Team they can add any sections they feel are missing but try and fill out as many sections as possible.
 * Inform the Team that the folder can contain other supporting documents or presentations.
 * Ask the Team to announce in the Team Telegram group when the initial draft is ready for Working Group Review.
-* Add a row to the New tab of the public Proposal Status Google sheet with Team, Category, and Summary. Note: There are no columns for the proposal or discussion link until it is moved into Committee Review.
-    * Option: Include the RFP Link (back to the repo Discussions forum) if this proposal is in response to an RFP.
 
 ## 3. Working Group Review
 ### Before Review
 * Once informed, you can move the folder from "1. New" to "2. Working Group Review".
-* Cut the proposal row from the **New** tab and paste into the next available row of the **WG Review** tab in the public Proposal Status Google sheet. Note: There are no columns for the proposal or discussion link until it is moved into Committee Review.
-* Copy the proposal row from the **WG Review** tab and put in the review tab of the Working Group Review Google sheet.
 * Let the other admins know this proposal is ready for Working Group Review in the Working Group Telegram channel.
-* Announce this status in the Team Telegram group.
 * Review the proposal for completeness.
    * Think about what Committee Members might ask for and make comments for corrections, additions, or refinements.
    * If comments are made, ask the Team to address in the Team Telegram group.
 
 ### After Review
-* Announce that the proposal completed Working Group Review and is now in Committee Review in the Team Telegram group.
+* Announce that the proposal is now in Committee Review in the Team Telegram group.
 * Create a new Discussion in the repo Discussions of the Github repo announcing the new proposal with a link back to the proposal document (not the folder!).
-* Update the proposal row on the **WG Review** tab of the public Proposal Status Google sheet;    
+* Add the proposal row on the **In Comm Review** tab of the public Proposal Status Google sheet;
+    * Add the Team Name.
+    * Add an applicable Category.
+    * Add a succinct Summary.    
     * Copy the document share link (not folder link) into the Proposal Link column of the row.
     * Copy the repo Discussion link to the Discussion Link column of the row.
     * Enter the total budget requested in the "$ Requested" column of the row.
+    * Optional: Link back the RFP the proposal was submitted for (in Github Wiki).
 
 ## 4. Committee Review
 * Move the proposal folder from "2. Working Group Review" to "3. Committee Review".
-* Copy the row from the **WG Review** tab of the public Proposal Status Google sheet to the **Ready to Review** tab of the private Committee Google sheet.
+* Copy the row from the **In Comm Review** tab of the public Proposal Status Google sheet to the **Ready to Review** tab of the private Committee Google sheet.
     * Ensure that each member has the review status drop down for that row.
-* Cut the row from the **WG Review** tab of the public Proposal Status Google sheet and paste in the **In Comm Review** tab.
 * Announce the availability of a new item as ready to review in the Infrastructure Committee Telegram group.
 
 ### Reviewers Select Yellow - Feedback
@@ -85,14 +83,33 @@ _This denotes a Committee Member has questions or other feedback they want addre
 _This denotes a Committee Member is not satisified with the proposal overall and would like major revisions._
 * Inform the Team in that Telgram group that one or more Committee Members would like them to revisit the proposal with the guidance provided.
 * Once addressed, reset all Red statuses of Committee Members.
-* Announce in the Infrastructure Committee Telegram gorup that the proposal is ready for review again.
+* Announce in the Infrastructure Committee Telegram group that the proposal is ready for review again.
 * Repeat this process until all Committee Members have selected Reviewed (green).
 
 ### Reviewers Select Green - Reviewed
 * Once all reviewers have selected Reviewed (green), the proposal is Ready to Vote.
 
 ## 5. Voting On Proposals
+Once all voting members have marked a proposal Reviewed (green), the proposal should move to the Voting stage.
+
+* Move the proposal row in the public Status sheet from the **In Comm Review** tab to the **Voting Tab**.
+* Move the proposal row in the private Committee Google Sheet from **Ready For Review** to **Ready For Voting**.
+    * Ensure that each member has the voting drop down for that row.
+* Once all voting members have marked their choice, voting is complete.
 
 ### Rejected Proposals
+If the proposal is rejected...
+
+* Move the proposal row to the **Rejected** tab of the public Status Google sheet.
+* Delete the row and voting dropdowns from the private Committee Google sheet.
+* Move the proposal folder from the **4. Ready For Voting** folder to the **5. Rejected** folder
 
 ### Approved Proposals
+If the proposal is accepted...
+
+* Move the proposal row to the **Accepted** tab of the public Status Google sheet.
+* Delete the row and voting dropdowns from the private Committee Google sheet.
+* Move the proposal folder from the **4. Ready For Voting** folder to the **5. Accepted** folder
+
+### Funded Proposals
+TBD...
