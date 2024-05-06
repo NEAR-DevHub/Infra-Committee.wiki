@@ -40,6 +40,16 @@ _This is an interim process while the Committee works on better tooling._
     * You can include other supporting documents or presentations in this folder.
 * Once you feel the proposal is ready, please post in the Telegram group.
 
+### Proposal Guidelines
+1. Please rename the file as "Proposal - [company/team] - Title".
+2. Please fill out all sections as is reasonable for your proposal.
+3. Please include only the current year budget. The budget should include both a total amount requested and an itemized list of how the funds will be used.
+4. If you have a multi-year plan, please call that out in a new section. You can refer to this in future proposals. We accept proposals only for the current calendar year.
+5. If you feel you need an additional section for your proposal — please add it! This is a suggested template based on what committee members asked to see. More information is welcome.
+6. If you have any promotional, marketing, or supporting documentation, please add it to this shared folder and call it out in your written proposal.
+
+Thanks!
+
 ## 3. Working Group Review
 * The Working Group members will do a spot review of the proposal and ask for any updates or corrections.
 
