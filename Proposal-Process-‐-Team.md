@@ -24,15 +24,8 @@ _This is an interim process while the Committee works on better tooling._
 
 ## 1. Initiate The Process (Proposal Pipeline)
 * Contact the Working Group Admins on our [Telegram](https://t.me/ic_requests) group to start the process.
-* Admins will create a Telegram group for your company / team as "IC <> [company / team name]". Admins will invite other Working Group members to help coordinate.
-* You will be sent a link to setup your Team and Team members in our Airtable CRM. The process cannot proceed until this is completed.
-    * Fill out the Team first!
-        * Team Type = your major or primary focus as a company / shop. Helps the committee search and find relevant teams for future projects.
-    * Fill out each Team Member next. Submit one form per member. After submitting a form, a button appears to "submit another".
-        * Include the email addresses for all team members you want to have access to the Google folder. These emails should be "Google compatible".
-        * Include the Github username for each member you want to have access to the Github repo. This will be used later if your proposal is approved.
-        * Feel free to add notes about who is the primary contact or other relevant details.
-* Admins will invite other team members you add to the CRM to the Telegram group.
+* Admins will create a Telegram group for your company / team as "IC (NEAR) <> [company / team name]". Admins will invite other Working Group members to help coordinate.
+* Admins will collect info in the Telegram group to add to our CRM for future commms, potential KYC and funding.
 
 ## 2. Creating The Proposal
 * You will receive a post in the Telegram group linking to your Google Drive. It will contain the template for the proposal.
@@ -41,12 +34,14 @@ _This is an interim process while the Committee works on better tooling._
 * Once you feel the proposal is ready, please post in the Telegram group.
 
 ### Proposal Guidelines
-1. Please rename the file as "Proposal - [company/team] - Title".
-2. Please fill out all sections as is reasonable for your proposal.
-3. Please include only the current year budget. The budget should include both a total amount requested and an itemized list of how the funds will be used.
-4. If you have a multi-year plan, please call that out in a new section. You can refer to this in future proposals. We accept proposals only for the current calendar year.
-5. If you feel you need an additional section for your proposal — please add it! This is a suggested template based on what committee members asked to see. More information is welcome.
-6. If you have any promotional, marketing, or supporting documentation, please add it to this shared folder and call it out in your written proposal.
+1. Please rename the file as "Proposal - [company/team] - [Title]".
+1. If you wish to address the proposal to anyone, please address to the Infrastructure Commmittee.
+1. Please fill out all sections as is reasonable for your proposal.
+1. Please remove all bullet text. That is placeholder info text to describe what is expected in each section. Your text should answer those questions naturally. These are suggestions for info the committee members are looking for.
+1. Please include only the current year budget. The budget should include both a total amount requested and an itemized list of how the funds will be used.
+1. If you have a multi-year plan, please call that out in a new section. You can refer to this in future proposals. We accept proposals only for the current calendar year.
+1. If you feel you need an additional section for your proposal — please add it! This is a suggested template based on what committee members asked to see. More information is welcome.
+1. If you have any promotional, marketing, or supporting documentation, please add it to this shared folder and call it out in your written proposal.
 
 Thanks!
 
