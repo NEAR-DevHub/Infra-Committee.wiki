@@ -1,78 +1,43 @@
-# The Proposal Process
-_This is an interim process while the Committee works on better tooling._
+# The Proposal Process_
 
-**Team** = Company, team, project, dev-entrepreneur, shop. etc. The submitter/s of the proposal.
+**Team** = Company, team, project, dev-entrepreneur, shop. Etc. The submitter/s of the proposal.
 
 ## Guidelines
-* Projects under $50k are likely to be reviewed by Admins and NF Ecosystem Success leaders and not presented to the council. These will follow a more standard NF process.
-* Budgets should be considered for one calendar year. If the project requires multiple years, please submit only the current year proposal with expected milestones. Teams should mention in a separate section a summary of the multi-year plan.
+* Projects under 50k will likely be reviewed by Admins and Ecosystem Success leaders and not presented to the council. These will follow a more standard NF process.
+* Budgets should be considered for one calendar year. If the project requires multiple years, please submit only the current year's proposal with expected milestones. Teams should mention a summary of the multi-year plan in a separate section.
 
-## Workflow
-* Proposals are created as a Google Document in a Google Folder.
-* Admins move Proposals through the process with status of; New --> Working Group Review --> Committee Review --> Ready For Voting --> Approved / Rejected --> Funded. Admins keep everyone apprised of what stage it is in.
-* Proposals will eventually be opened as "view only" for the public and linked to a Github Discussion on this repo.
-* The [Proposal Status Google Sheet](https://docs.google.com/spreadsheets/d/1sjUgUnY_Ufw8RjfUFj5K2RM6gYC3XBRVu1iYXzD3cBQ/edit?usp=sharing) (view only) is available for anyone to see where a proposal is at in the process.
+## Workflow_
+* Create a Telegram group or provide an existing one to the committee.
+* Proposals are created as stand-alone or in response to an RFP. Use the [Infrastructure Committee Portal](https://dev.near.org/infrastructure-committee.near/widget/near-prpsls-bos.components.pages.app?page=about) to make submissions.
+* The public, the working group, and the committee will be free to ask questions or provide attestations. Please respond as soon as possible.
 
-### Proposal Status Google Sheet -- Key
-* **RFP Link** = if the proposal was in response to an RFP, a link should be listed here pointing back to the announcement on this Github repo Discussions.
-* **Category** = Area the proposal covers; RPC Nodes, Wallets, Indexers, Oracles, Relayers, etc. 
-* **Summary** = a brief overview of the proposal
-* **Team** = the company or team making the proposal.
-* **Proposal Link** = link back to the document in the proposal folder on Google Drive.
-* **Discussion Link** = A link back to the Github Discussion in this repo.
-* **$$ Requested** = The total (in US dollars) budget requested.
-
-## 1. Initiate The Process (Proposal Pipeline)
-* Contact the Working Group Admins on our [Telegram](https://t.me/ic_requests) group to start the process.
-* Admins will create a Telegram group for your company / team as "IC (NEAR) <> [company / team name]". Admins will invite other Working Group members to help coordinate.
-* Admins will collect info in the Telegram group to add to our CRM for future commms, potential KYC and funding.
+## 1. Create a Telegram Group
+* _Only required if one doesn't exist. If one already exists, please inform the committee in the ic_requests group._
+* _Sensitive information will need to be shared in this group. If you have a larger group, we suggest you ask us to create a new group with a more limited audience._
+* Contact the Working Group Admins on our [Telegram](https://t.me/ic_requests) group.
+* Admins will create a Telegram group for your company/team as "IC (NEAR) <> [company/team name]." Admins will invite other Working Group members to help coordinate. You are welcome to invite any team members you are comfortable with to the group.
+* This will be the primary channel for all communications that require privacy, coordination of KYC/B, funding coordination, and project management of approved proposals.
 
 ## 2. Creating The Proposal
-* You will receive a post in the Telegram group linking to your Google Drive. It will contain the template for the proposal.
-    * Please try and fill out as much as possible. Add any sections you feel are missing or you want to include in your proposal.
-    * You can include other supporting documents or presentations in this folder.
-* Once you feel the proposal is ready, please post in the Telegram group.
+* Please use the [Proposal Markdown Template](https://docs.google.com/document/d/1UZRfOE1JAOhsnSmp-RmL2hY7KPJbpBImKZVvPV4YJmA/edit?usp=sharing) for the **Body** of your proposal. These sections prompt for information the committee would like to make an informed decision.
 
 ### Proposal Guidelines
-1. Please rename the file as "Proposal - [company/team] - [Title]".
-1. If you wish to address the proposal to anyone, please address to the Infrastructure Commmittee.
 1. Please fill out all sections as is reasonable for your proposal.
-1. Please remove all bullet text. That is placeholder info text to describe what is expected in each section. Your text should answer those questions naturally. These are suggestions for info the committee members are looking for.
-1. Please include only the current year budget. The budget should include both a total amount requested and an itemized list of how the funds will be used.
-1. If you have a multi-year plan, please call that out in a new section. You can refer to this in future proposals. We accept proposals only for the current calendar year.
-1. If you feel you need an additional section for your proposal — please add it! This is a suggested template based on what committee members asked to see. More information is welcome.
-1. If you have any promotional, marketing, or supporting documentation, please add it to this shared folder and call it out in your written proposal.
+1. Responding to each comment in the markdown template is unnecessary. These are provided as helpful hints. Please feel free to remove any comments from your submission.
+1. Please include only the current year's budget. The budget should include the total amount requested and an itemized list of how the funds will be used.
+1. If you have a multi-year plan, please mention it in a new section. You can refer to this in future proposals. We accept proposals only for the current calendar year.
+1. If you need an additional section for your proposal — please add it! This is a suggested template based on what committee members asked to see. More information is welcome.
+1. If you have any promotional, marketing, or supporting documentation, please link to it in your proposal. This information needs to be revised in the body of the proposal.
 
 Thanks!
 
-## 3. Working Group Review
-* The Working Group members will do a spot review of the proposal and ask for any updates or corrections.
-
-## 4. Committee Review
-* An Admin will add a post to the Github Discussion announcing this status change.
-* An Admin will post this status to your Telegram group.
-* The Committee will be informed your proposal is ready to review.
-* The proposal will be in committee review for 7 - 21 days; depending on how many questions or corrections are required.
-    * Proposals may require further clarification. These will be added as comments on the proposal document.
-    * Please respond to comments in a timely manner. Failure to respond will result in the voting on the proposal to be delayed.
-* The committee may invite submitters to a committee meeting for questions or to make a presentation. You will be informed and given the opportunity to prepare beforehand.
-* Once all Committee Members have reviewed the proposal, it's ready to move to the Ready to Vote stage.
-
 ## 5. Voting On Proposals
-* An Admin will add a post to the Github Discussion announcing this status change.
-* An Admin will post this status to your Telegram group.
-* The Committee Members vote async and privately.
-* Once all Committee Members have voted, the proposal will be marked as Approved or Rejected.
+Based on the volume of submissions, the Infrastructure Committee will meet periodically to vote on proposals. The committee endeavors to vote on proposals promptly. Parties are notified via a response in the proposal thread on the portal.
 
 ### A. Approved Proposals
-* An Admin will add a post to the Github Discussion announcing this status change.
-* An Admin will post this status to your Telegram group.
-* After approval your proposal moves to the Funding Process.
+Approved proposals move into the Funding Pipeline. You can learn more about it on the Funding Wiki page.
 
 ### B. Rejected Proposals
-* An Admin will add a post to the Github Discussion announcing this status change.
-* An Admin will post this status to your Telegram group.
-* In some cases, the Committee will reject a proposal with notes on what they would consider if resubmitted.
-* In other cases, the Committee may reject a proposal with no desired resubmission.
-* The outcome and relevant notes will be included in the same Google proposal document.
+Rejections will be posted in the proposal thread on the proposal.
+
  
