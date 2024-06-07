@@ -6,7 +6,7 @@
 * Projects under 50k will likely be reviewed by Admins and Ecosystem Success leaders and not presented to the council. These will follow a more standard NF process.
 * Budgets should be considered for one calendar year. If the project requires multiple years, please submit only the current year's proposal with expected milestones. Teams should mention a summary of the multi-year plan in a separate section.
 
-## Workflow_
+## Workflow
 * Create a Telegram group or provide an existing one to the committee.
 * Proposals are created as stand-alone or in response to an RFP. Use the [Infrastructure Committee Portal](https://dev.near.org/infrastructure-committee.near/widget/near-prpsls-bos.components.pages.app?page=about) to make submissions.
 * The public, the working group, and the committee will be free to ask questions or provide attestations. Please respond as soon as possible.
@@ -35,7 +35,7 @@ Thanks!
 Based on the volume of submissions, the Infrastructure Committee will meet periodically to vote on proposals. The committee endeavors to vote on proposals promptly. Parties are notified via a response in the proposal thread on the portal.
 
 ### A. Approved Proposals
-Approved proposals move into the Funding Pipeline. You can learn more about it on the Funding Wiki page.
+Approved proposals move into the Funding Pipeline. You can learn more about it on the [Funding Wiki page.](https://github.com/near/Infrastructure-Working-Group/wiki/Funding-Process-%E2%80%90-Company#the-funding-pipeline).
 
 ### B. Rejected Proposals
 Rejections will be posted in the proposal thread on the proposal.
