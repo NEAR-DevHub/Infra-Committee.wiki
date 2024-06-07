@@ -31,7 +31,7 @@
 
 Thanks!
 
-## 5. Voting On Proposals
+## 3. Voting On Proposals
 Based on the volume of submissions, the Infrastructure Committee will meet periodically to vote on proposals. The committee endeavors to vote on proposals promptly. Parties are notified via a response in the proposal thread on the portal.
 
 ### A. Approved Proposals
@@ -39,5 +39,3 @@ Approved proposals move into the Funding Pipeline. You can learn more about it o
 
 ### B. Rejected Proposals
 Rejections will be posted in the proposal thread on the proposal.
-
- 
