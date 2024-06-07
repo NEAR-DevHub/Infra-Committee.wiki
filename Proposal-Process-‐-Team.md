@@ -1,4 +1,4 @@
-# The Proposal Process_
+# The Proposal Process
 
 **Team** = Company, team, project, dev-entrepreneur, shop. Etc. The submitter/s of the proposal.
 
