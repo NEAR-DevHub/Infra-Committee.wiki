@@ -12,7 +12,7 @@ The process involves a combination of Github, The [Infrastructure Committee Port
 * Outages should be reported via the Zendesk process. See below.
 
 ## Submit a Proposal
-See the [[Wiki | Proposal-Process--Team]] article.
+See the [Wiki](https://github.com/near/Infrastructure-Working-Group/wiki/Proposal-Process-%E2%80%90-Team) article.
 
 ## Report an Outage
 Coming soon...
