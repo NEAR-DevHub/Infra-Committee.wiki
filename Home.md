@@ -1,7 +1,7 @@
 Welcome to the Infrastructure-Working-Group wiki! This houses information about the Committee, Working Group, Projects, RFPs, and Proposals.
 
 # Overview
-The process involves a combination of Github, The [Infrastructure Committee Portal](https://dev.near.org/infrastructure-committee.near/widget/near-prpsls-bos.components.pages.app?page=about), and Zendesk for the participation of the committee members, the working group, ecosystem partners, and the community.
+The process involves a combination of Github and The [Infrastructure Committee Portal](https://dev.near.org/infrastructure-committee.near/widget/near-prpsls-bos.components.pages.app?page=about) for the participation of the committee members, the working group, ecosystem partners, and the community.
 
 * Committee and Infra Working Group meeting notes will be posted in Discussions for transparency and comments.
 * Regular Blog Posts will be posted in the Announcements category of Discussions. These will often be linked to social media posts.
