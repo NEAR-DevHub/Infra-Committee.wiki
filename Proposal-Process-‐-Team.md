@@ -7,7 +7,7 @@
 * Budgets should be considered for one calendar year. If the project requires multiple years, please submit only the current year's proposal with expected milestones. Teams should mention a summary of the multi-year plan in a separate section.
 
 ## Workflow
-* Proposals are created as stand-alone or in response to an RFP. Use the [Infrastructure Committee Portal](https://dev.near.org/infrastructure-committee.near/widget/near-prpsls-bos.components.pages.app?page=about) to make submissions.
+* Proposals are created as stand-alone or in response to an RFP. Use the [Infrastructure Committee Portal](https://dev.near.org/infrastructure-committee.near/widget/app?page=about) to make submissions.
 * The public, the working group, and the committee will be free to ask questions or provide attestations. Please respond as soon as possible.
 * If your proposal is approved, you will create a Telegram group or provide an existing one to the committee. This group should only include people you want privy to private information.
 
